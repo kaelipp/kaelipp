@@ -9,7 +9,7 @@ status   looking for a role
 
 ▸ **Start here:** [kaelipp.github.io](https://kaelipp.github.io), my portfolio with four project case studies.
 
-Computer engineering graduate (Telkom University, 2021 to 2025), looking for a general IT role with web duties.
+So far I have monitored a server room during a network administrator internship, published articles on a WordPress site, and helped build a Raspberry Pi security-testing prototype in a team of three.
 
 ## ▸ Featured
 
@@ -24,9 +24,8 @@ tests    62 of 62 passing
 
 [site-health-checker](https://github.com/kaelipp/site-health-checker) reads a few pages of a website and lists what to fix first, ordered by priority. Case study: [kaelipp.github.io/projects/site-health-checker](https://kaelipp.github.io/projects/site-health-checker/).
 
-| | |
-| :--- | :--- |
 | Looking for | General IT role with web duties |
+| :--- | :--- |
 | Education | Bachelor of Computer Engineering, Telkom University, 2021 to 2025 |
 | Experience | Network administrator internship at BP3IP Jakarta, 2025 to 2026; WordPress content publishing contract for Travelxplore.id, 2024 |
 | Capstone | Portable IoT security-testing device on a Raspberry Pi 4, in a team of three; my role was development, documentation and testing |
