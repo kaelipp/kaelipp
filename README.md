@@ -1,10 +1,18 @@
 # Kevin Alif Bagaskara · kaelipp
 
-```text
-sys.profile ─────────────────────────────
-role     general IT, web duties
-degree   computer engineering, 2021 to 2025
-status   looking for a role
+```ansi
+[1;32mkaelipp@github[0m:[1;34m~[0m$ neofetch
+
+[36m░░░░░░░░░░░░░░░░░[0m   [1;36mkaelipp@github[0m
+[36m░░░░░▀▄░░░▄▀░░░░░[0m   ──────────────────────────────
+[36m░░░░▄█▀███▀█▄░░░░[0m   [1;36mrole     [0mgeneral IT, web duties
+[36m░░░█▀███████▀█░░░[0m   [1;36mdegree   [0mcomputer engineering, 2021-25
+[36m░░░█░█▀▀▀▀▀█░█░░░[0m   [1;36mstatus   [0mlooking for a role
+[36m░░░░░░▀▀░▀▀░░░░░░[0m   [1;36msite     [0mkaelipp.github.io
+[36m░░░░░░░░░░░░░░░░░[0m   [1;36mtools    [0mPython, Nuxt, Vue, Tailwind CSS
+
+                    [40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [0m
+                    [100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [0m
 ```
 
 ▸ **Start here:** [kaelipp.github.io](https://kaelipp.github.io), my portfolio with four project case studies.
